@@ -9,6 +9,9 @@ cat <file_prefix>_id_rsa.pub | pbcopy
 Virtual Environment
 -------------------
 pip install virtualenv
+
 virtialenv vena
+
 source venv/bin/activate
+
 deactivate
