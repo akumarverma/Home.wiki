@@ -15,3 +15,9 @@ virtialenv vena
 source venv/bin/activate
 
 deactivate
+
+Removing previously added files
+-------------------
+git rm -r --cached .
+git add .
+git commit -m ".gitignore fix"
