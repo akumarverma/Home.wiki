@@ -16,6 +16,8 @@ source venv/bin/activate
 
 deactivate
 
+
+
 Removing previously added files
 -------------------
 git rm -r --cached .
@@ -24,3 +26,6 @@ git add .
 
 git commit -m ".gitignore fix"
 
+Mongo DB setup
+-------------------
+/Users/amitverma/mongodb/bin/mongod --dbpath=/Users/amitverma/mongodb-data
